@@ -1,2 +1,6 @@
-# Money-management-system
-I got the project on money management system here is the files 
+Structure of my project Money-management-system-
+├── index.html
+├── style.css
+├── scheme.js     (class / structure)
+├── script.js     (functions)
+├── task.js       (array data)
